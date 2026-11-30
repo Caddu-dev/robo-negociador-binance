@@ -6,10 +6,12 @@ Projeto desenvolvido para TCC da UNIFACCAMP.
 
 ## Requisitos
 - Python 3.14
-- Chave de API da Binance
+- Chave de API da Binance com permissão apenas para negociação à vista, sem permissão de saque
 
 ## Instalação
+```
 py -m pip install -r requirements.txt
+```
 
 ## Configuração
 Cadastre nas variáveis de ambiente do Windows:
